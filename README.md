@@ -48,6 +48,10 @@ on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pac
 page. Then open the downloaded file on your Android phone to install.
 Updates install directly over the previous version — your settings are kept.
 
+## 📸 Screenshots 
+
+<p align="center">   <img width="220" alt="Home" src="https://github.com/user-attachments/assets/59d592ef-d1e7-431a-8448-d16db0925fc9" />   <img width="220" alt="Apply" src="https://github.com/user-attachments/assets/1dfe3ee7-4fc1-488b-a4ed-0d68e9587f0a" />   <img width="220" alt="Experiment" src="https://github.com/user-attachments/assets/b0641e28-d394-4a14-8dda-c36afc00f720" />   <img width="220" alt="Request" src="https://github.com/user-attachments/assets/57af4512-2185-44f8-a99b-0f0a193fdb7a" /> </p> 
+
 ## ✨ Features
 
 ### 🎨 Icons
