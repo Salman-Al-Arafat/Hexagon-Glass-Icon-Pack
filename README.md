@@ -48,9 +48,10 @@ on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pac
 page. Then open the downloaded file on your Android phone to install.
 Updates install directly over the previous version — your settings are kept.
 
-## 📸 Screenshots 
+## 📸 Screenshots
 
-<table align="center"><tr><th>Home (liquid)</th><th>Request</th><th>Experiment</th></tr><tr><td><img width="180" alt="Home (liquid)" src="https://github.com/user-attachments/assets/59d592ef-d1e7-431a-8448-d16db0925fc9"></td><td><img width="180" alt="Request" src="https://github.com/user-attachments/assets/57af4512-2185-44f8-a99b-0f0a193fdb7a"></td><td><img width="180" alt="Experiment" src="https://github.com/user-attachments/assets/b0641e28-d394-4a14-8dda-c36afc00f720"></td></tr><tr><th>Material UI Home</th><th>Apply</th><th>Settings (Material)</th></tr><tr><td><img width="180" alt="Material UI Home" src="https://github.com/user-attachments/assets/484d6792-6120-4c90-85e5-ce69ac8829c6"></td><td><img width="180" alt="Apply (Material)" src="https://github.com/user-attachments/assets/8cf0defd-cfff-404a-953d-52dd9b978bb3"></td><td><img width="180" alt="Settings (Material)" src="https://github.com/user-attachments/assets/9620136f-4ed3-4f5a-9bfd-8af9956858f1"></td></tr></table> 
+<p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - cat" src="screenshots/promo-4.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - Origin Hex" src="screenshots/promo-2.jpg" /> </p> <p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - forest" src="screenshots/promo-1.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - iPhone" src="screenshots/promo-3.jpg" /> </p> 
+
 
 ## ✨ Features
 
