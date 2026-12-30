@@ -50,7 +50,7 @@ Updates install directly over the previous version — your settings are kept.
 
 ## 📸 Screenshots
 
-<p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - cat" src="screenshots/promo-4.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - Origin Hex" src="screenshots/promo-2.jpg" /> </p> <p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - forest" src="screenshots/promo-1.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - iPhone" src="screenshots/promo-3.jpg" /> </p> 
+<p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - cat" src="screenshots/final-1.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - Origin Hex" src="screenshots/final-2.jpg" /> </p> <p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - forest" src="screenshots/final-3.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - iPhone" src="screenshots/final-4.jpg" /> </p> 
 
 
 ## ✨ Features
