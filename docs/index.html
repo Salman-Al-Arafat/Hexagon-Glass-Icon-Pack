@@ -59,6 +59,6 @@ document.getElementById('b-crypto').classList.toggle('on',k==='crypto');
 document.getElementById('coins').classList.toggle('hidden',k!=='crypto');
 render(k==='binance'?'binance':'evm');}
 function coin(k){render(k);}
-function cp(b){navigator.clipboard.writeText(D[cur].addr).then(()=>{b.textContent='✓ Copied';setTimeout(()=>b.textContent='⧉ Copy',1500);});}
+function cp(b){clearTimeout(b._t);const done=()=>{b.textContent='✓ Copied';clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent='⧉ Copy';},2000);};const fb=()=>{try{const t=document.createElement('textarea');t.value=D[cur].addr;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();}catch(e){}done();};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(D[cur].addr).then(done).catch(fb);}else{fb();}}
 render('binance');
 </script></body></html>
