@@ -166,10 +166,14 @@ and select an option to see its QR code and address.
 
 ## 🔒 Usage
 
-Anyone can download and use this icon pack on their device. Please don't
-redistribute, repackage or sell the icon pack or its icons. App names and
-logos belong to their respective owners; icons here are redrawn in this
-pack's own style.
+Copyright © 2026–2027 **`Salman Al Arafat`**. All rights reserved.
+
+Anyone can download and use this icon pack on their device. The source code
+is public for transparency and trust only — you may view it, but you may not
+copy, clone, reuse, redistribute, repackage, modify or sell the icon pack,
+its icons or its source code. See [LICENSE](LICENSE). App names and logos
+belong to their respective owners; icons here are redrawn in this pack's
+own style.
 
 ## 👤 Developer
 
