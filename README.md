@@ -178,3 +178,7 @@ Made by **Salman Al Arafat** — [GitHub](https://github.com/Salman-Al-Arafat)
 
 More apps: [Universal Send](https://github.com/Salman-Al-Arafat/Universal-Send) ·
 [AutoClicker PC](https://github.com/Salman-Al-Arafat/AutoClicker-PC)
+
+---
+
+**Keywords:** hexagon icon pack, glass icon pack, liquid glass icons, android icon pack, hexagon icons, launcher icons, nova launcher, lawnchair, niagara launcher, transparent icons, white icons, minimal icons, android customization, icon pack apk
