@@ -164,12 +164,21 @@ Base · Arbitrum), Bitcoin, Tron (TRC20) and Solana. Open the
 [donate panel](https://salman-al-arafat.github.io/Hexagon-Glass-Icon-Pack/)
 and select an option to see its QR code and address.
 
-## 🔒 Usage
+## © Copyright & Usage
 
-Anyone can download and use this icon pack on their device. Please don't
-redistribute, repackage or sell the icon pack or its icons. App names and
-logos belong to their respective owners; icons here are redrawn in this
-pack's own style.
+**© 2026–2027 Salman Al Arafat. All rights reserved.**
+
+Anyone may download and use the released **`Hexagon Glass Icon Pack`** APK
+on their own device. No other rights are granted. Copying, cloning,
+redistributing, repackaging, modifying, selling, or reusing the icon pack,
+its icons, artwork, implementation, or other original materials — in whole
+or in part — is not permitted without prior written permission from
+**`Salman Al Arafat`**. The source code is proprietary and is not provided
+in this repository. Unauthorized copies may be reported to GitHub under its
+DMCA / copyright policy. See [LICENSE](LICENSE).
+
+App names and logos belong to their respective owners; icons here are
+redrawn in this pack's own style.
 
 ## 👤 Developer
 
