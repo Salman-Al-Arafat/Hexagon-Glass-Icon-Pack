@@ -59,7 +59,16 @@ Updates install directly over the previous version — your settings are kept.
 
 ## 📸 Screenshots
 
-<p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - cat" src="screenshots/final-1.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - Origin Hex" src="screenshots/final-2.jpg" /> </p> <p align="center">   <img width="420" alt="Hexagon Glass Icon Pack promo - forest" src="screenshots/final-3.jpg" />   <img width="420" alt="Hexagon Glass Icon Pack promo - iPhone" src="screenshots/final-4.jpg" /> </p> 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><img width="100%" alt="Hexagon Glass Icon Pack promo - cat" src="screenshots/final-1.jpg" /></td>
+    <td align="center" width="50%"><img width="100%" alt="Hexagon Glass Icon Pack promo - Origin Hex" src="screenshots/final-2.jpg" /></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img width="100%" alt="Hexagon Glass Icon Pack promo - forest" src="screenshots/final-3.jpg" /></td>
+    <td align="center" width="50%"><img width="100%" alt="Hexagon Glass Icon Pack promo - iPhone" src="screenshots/final-4.jpg" /></td>
+  </tr>
+</table>
 
 
 ## ✨ Features
@@ -76,8 +85,10 @@ Updates install directly over the previous version — your settings are kept.
 ### 📱 Companion app
 - **Home** — summary of your phone's apps and how many are supported,
   random icons over your own wallpaper, share and rate
-- **Icons** — browse popular icons with fast inline search across
-  every icon in the pack
+- **Icons** — browse popular icons and search across every icon
+  in the pack
+- **Smooth animation** throughout the app
+- **New launcher support** — more launchers supported for one-tap apply
 - **Apply** — apply the pack to supported launchers (Nova, Niagara,
   Lawnchair, Pixel, Samsung, vivo, OPPO/realme, Infinix, OnePlus, Smart,
   Action, Microsoft and more); installed launchers are highlighted
