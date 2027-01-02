@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <img alt="10,372 icons · 10,736 mappings · 7,800+ supported apps · ~95% popular coverage" src="assets/stats.svg" width="760">
+</p>
+
+<p align="center">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack?label=latest&color=blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2-blue">
