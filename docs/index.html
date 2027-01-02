@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donate — Hexagon Glass Icon Pack</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:linear-gradient(160deg,#0b1220,#14213d 55%,#0b1220);color:#eef2f7;min-height:100vh;display:flex;justify-content:center;padding:28px 16px}
+.card{width:100%;max-width:520px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+h1{margin:0 0 6px;font-size:26px;text-align:center}.sub{text-align:center;opacity:.75;margin:0 0 22px;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+button{cursor:pointer;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;padding:11px 18px;border-radius:999px;font-size:15px;font-weight:600;transition:all .25s}
+button:hover{transform:translateY(-1px);background:rgba(255,255,255,.16)}
+button.on{background:#f0b90b;color:#111;border-color:#f0b90b}
+.panel{text-align:center;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.qrwrap{position:relative;width:260px;height:260px;margin:14px auto;background:#fff;border-radius:18px;padding:12px}
+.qrwrap img.qr{width:100%;height:100%}
+.logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#fff;border:3px solid #fff}
+.addr{word-break:break-all;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px;font-family:ui-monospace,monospace;font-size:13px;margin:12px 0}
+.note{font-size:13px;opacity:.8;line-height:1.55}.hidden{display:none}
+.copy{background:#2ea44f;border-color:#2ea44f;color:#fff}
+</style></head><body>
+<div class="card">
+<h1>❤️ Donate</h1>
+<p class="sub">Hexagon Glass Icon Pack · by Salman Al Arafat<br>10,372 icons · 10,736 mappings · 7,800+ supported apps</p>
+<div class="row">
+<button id="b-binance" class="on" onclick="top2('binance')">Binance Pay</button>
+<button id="b-crypto" onclick="top2('crypto')">Crypto Address Pay</button>
+</div>
+<div class="row hidden" id="coins">
+<button data-c="evm" onclick="coin('evm')">EVM</button>
+<button data-c="bitcoin" onclick="coin('bitcoin')">Bitcoin</button>
+<button data-c="tron" onclick="coin('tron')">Tron</button>
+<button data-c="solana" onclick="coin('solana')">Solana</button>
+</div>
+<div class="panel" id="panel"></div>
+</div>
+<script>
+const D={
+binance:{name:'Binance Pay',qr:'qr/binance.svg',addr:'930464716',label:'Binance UID',logo:'◆',bg:'#f0b90b',note:'Scan with the Binance app to pay, or send to the UID above.'},
+evm:{name:'EVM Address',qr:'qr/evm.svg',addr:'0xA853cc915C393De29fba4D57eEfBe904D2eaC3cE',label:'EVM address',logo:'Ξ',bg:'#627eea',note:'Popular networks: BNB Chain (BEP20 — recommended, low fee), Ethereum (ERC20), Polygon, Base, Arbitrum. Same address on all EVM networks.'},
+bitcoin:{name:'Bitcoin',qr:'qr/bitcoin.svg',addr:'bc1qfzu92rudvzpxkt0c2wps02gnlps0yyyva6y9ku',label:'Bitcoin address',logo:'₿',bg:'#f7931a',note:'Send BTC on the Bitcoin network only.'},
+tron:{name:'Tron (TRC20)',qr:'qr/tron.svg',addr:'TKrUhgBaGXDya51Ng9vu2ueBsuqzFCHvDW',label:'Tron address',logo:'T',bg:'#eb0029',note:'Send USDT (TRC20) or TRX on the Tron network.'},
+solana:{name:'Solana',qr:'qr/solana.svg',addr:'5YjEasT7oZpCySUHvstu7nuZ86H7dNzwdvFLBmX7Q5PM',label:'Solana address',logo:'◎',bg:'#9945ff',note:'Send SOL or USDT/USDC on the Solana network.'}};
+function show(k){const d=D[k];document.getElementById('panel').innerHTML=
+`<h2 style="margin:8px 0 0">${d.name}</h2><div class="qrwrap"><img class="qr" src="${d.qr}" alt="${d.name} QR"><div class="logo" style="background:${d.bg}">${d.logo}</div></div>
+<div style="font-size:12px;opacity:.7">${d.label}</div><div class="addr">${d.addr}</div>
+<button class="copy" onclick="navigator.clipboard.writeText('${d.addr}');this.textContent='Copied ✓'">Copy address</button>
+<p class="note">${d.note}</p>`;
+document.querySelectorAll('#coins button').forEach(b=>b.classList.toggle('on',b.dataset.c===k));}
+function top2(t){document.getElementById('b-binance').classList.toggle('on',t==='binance');
+document.getElementById('b-crypto').classList.toggle('on',t==='crypto');
+document.getElementById('coins').classList.toggle('hidden',t!=='crypto');
+show(t==='binance'?'binance':'evm');}
+function coin(k){show(k)}
+show('binance');
+</script></body></html>

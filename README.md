@@ -6,17 +6,17 @@
 
 <p align="center">
   <b>Liquid-glass hexagon icons for Android</b><br>
-  125 icons · Material &amp; Transparency Liquid Glass · Icon requests built in
+  10,372 icons · 10,736 mappings · 7,800+ supported apps · Material &amp; Transparency Liquid Glass
 </p>
 
 <p align="center">
-  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.1/Hexagon-Glass-Icon-Pack-v1.1.apk"><img alt="Download APK" src="https://img.shields.io/badge/⬇_Download-Early_Access_Download_v1.1_APK-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download APK" src="https://img.shields.io/badge/⬇_Download_Download_v1.2_APK-2ea44f?style=for-the-badge"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack?label=latest&color=blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1_Early_Access-blue">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2-blue">
   <img alt="Personal use" src="https://img.shields.io/badge/use-personal-orange">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/total?label=downloads"></a>
 </p>
@@ -27,26 +27,35 @@ glyphs and transparent cutouts. It comes with a full companion app — browse
 the icons, apply the pack to your launcher, and request icons that are
 missing.
 
-> **v1.1 Early Access:** anyone can download and use this pack. Not every
-> app is covered out of the box yet — but now, with the built-in
-> **Experiment** feature, **any application can be supported**: select an
-> unsupported app, generate its hexagon glass icon right on your phone,
-> and update the pack — support for that app is added instantly, no
-> waiting for the next release.
-
 ## ⬇️ Download
 
 <p align="center">
-  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.1/Hexagon-Glass-Icon-Pack-v1.1.apk"><img alt="Download Hexagon Glass Icon Pack v1.1 Early Access APK" src="https://img.shields.io/badge/Early_Access_Download-v1.1-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download Hexagon Glass Icon Pack v1.2 APK" src="https://img.shields.io/badge/Download-v1.2-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
 </p>
 
-**Early Access Download — main version 1.1** (latest version: 1.1).
-Early Access builds may have bugs — please report any issue you find.
+**Download — version 1.2** (latest version: 1.2).
 
 Click the button above to download the APK directly, or browse all versions
 on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases)
 page. Then open the downloaded file on your Android phone to install.
 Updates install directly over the previous version — your settings are kept.
+
+
+## 📊 Coverage
+
+<div align="center">
+
+| 🎨 Icons | 🔗 Mappings | 📱 Supported apps | ⭐ Popular coverage |
+|:---:|:---:|:---:|:---:|
+| **10,372** | **10,736** | **7,800+** | **~95%** |
+
+</div>
+
+> **10,372 hexagon glass icons** with **10,736 app mappings** covering
+> **7,800+ supported apps** — around **95% of the most popular apps**
+> are covered out of the box (checked against the 5,000 most popular
+> apps: 95.9% mapped). Anything still missing can be generated on your
+> phone with the built-in **Experiment** engine.
 
 ## 📸 Screenshots
 
@@ -56,8 +65,10 @@ Updates install directly over the previous version — your settings are kept.
 ## ✨ Features
 
 ### 🎨 Icons
-- **125 hexagon glass icons** with **319 app mappings** (package + activity
-  variants, so icons actually replace on your phone)
+- **10,372 hexagon glass icons** with **10,736 app mappings** covering
+  **7,800+ supported apps** (package + activity variants, so icons
+  actually replace on your phone)
+- Around **95% of the most popular apps** covered out of the box
 - One consistent frame, size, shadow and 3D glass effect on every icon
 - Single-colour logos in white, two-colour logos in white + grey, cutouts
   kept transparent
@@ -65,7 +76,8 @@ Updates install directly over the previous version — your settings are kept.
 ### 📱 Companion app
 - **Home** — summary of your phone's apps and how many are supported,
   random icons over your own wallpaper, share and rate
-- **Icons** — browse every icon in the pack with pop-up animations
+- **Icons** — browse popular icons with infinite scroll and fast inline
+  search across every icon in the pack
 - **Apply** — apply the pack to supported launchers (Nova, Niagara,
   Lawnchair, Pixel, Samsung, vivo, OPPO/realme, Infinix, OnePlus, Smart,
   Action, Microsoft and more); installed launchers are highlighted
@@ -80,7 +92,7 @@ Updates install directly over the previous version — your settings are kept.
 - Multiple languages (System, English, বাংলা, हिन्दी, Español, العربية,
   Français) and smooth animations throughout
 
-## 🧪 Experiment — support any app yourself (v1.1 Early Access)
+## 🧪 Experiment — support any app yourself
 
 Missing an icon? You don't have to wait anymore. In **Request**, select
 any unsupported apps and tap **Experiment**:
@@ -124,7 +136,22 @@ needed for generation.
 | Platform | Android |
 | Launcher | Any launcher with third-party icon-pack support (Nova, Niagara, Lawnchair, vivo, Samsung, etc.) |
 | Package | `com.salmanalarafat.hexagonglassiconpack` |
-| Version | 1.1 Early Access |
+| Version | 1.2 |
+
+
+## ❤️ Donate
+
+If you like this icon pack, you can support development:
+
+<p align="center">
+  <a href="https://salman-al-arafat.github.io/Hexagon-Glass-Icon-Pack/"><img alt="Donate" src="https://img.shields.io/badge/❤️_Donate-Binance_Pay_·_Crypto-2ea44f?style=for-the-badge"></a>
+</p>
+
+**Binance Pay** (UID `930464716`) or **Crypto Address Pay** — EVM
+(BNB Chain BEP20 recommended, low fee · Ethereum ERC20 · Polygon ·
+Base · Arbitrum), Bitcoin, Tron (TRC20) and Solana. Open the
+[donate panel](https://salman-al-arafat.github.io/Hexagon-Glass-Icon-Pack/)
+and select an option to see its QR code and address.
 
 ## 🔒 Personal use
 
