@@ -6,7 +6,9 @@
   <img alt="Hexagon Glass Icon Pack app icon" src="assets/app-icon.svg" width="96">
 </p>
 
-<h1 align="center"><code>Hexagon Glass Icon Pack</code></h1>
+<p align="center">
+  <img alt="Hexagon Glass Icon Pack" src="assets/title-text.svg" width="640">
+</p>
 
 <p align="center"><sub>Simple white &amp; grey icons in a liquid-glass hexagon frame</sub></p>
 
