@@ -4,10 +4,6 @@
   <img alt="🇵🇸 Free Palestine — Stand for Humanity" src="assets/free-palestine.svg" width="760">
 </p>
 
-> **For personal use.** This icon pack is made for personal use — anyone can
-> download and use it on their own phone, but please don't redistribute or
-> sell it.
-
 <p align="center">
   <b>Liquid-glass hexagon icons for Android</b><br>
   10,372 icons · 10,736 mappings · 7,800+ supported apps · Material &amp; Transparency Liquid Glass
@@ -18,18 +14,13 @@
 </p>
 
 <p align="center">
-  <img alt="10,372 icons · 10,736 mappings · 7,800+ supported apps · ~95% popular coverage" src="assets/stats.svg" width="760">
-</p>
-
-<p align="center">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack?label=latest&color=blue"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2-blue">
-  <img alt="Personal use" src="https://img.shields.io/badge/use-personal-orange">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/total?label=downloads"></a>
 </p>
 
-Hexagon Glass Icon Pack gives your home screen a clean liquid-glass look:
+**`Hexagon Glass Icon Pack`** gives your home screen a clean liquid-glass look:
 every icon sits in the same rounded hexagon glass frame, with white/grey
 glyphs and transparent cutouts. It comes with a full companion app — browse
 the icons, apply the pack to your launcher, and request icons that are
@@ -172,17 +163,16 @@ Base · Arbitrum), Bitcoin, Tron (TRC20) and Solana. Open the
 [donate panel](https://salman-al-arafat.github.io/Hexagon-Glass-Icon-Pack/)
 and select an option to see its QR code and address.
 
-## 🔒 Personal use
+## 🔒 Usage
 
-This project is shared **for personal use**. Anyone can download it and use
-it on their own device. Please don't redistribute, repackage or sell the
-icon pack or its icons. App names and logos belong to their respective
-owners; icons here are redrawn in this pack's style for personal
-customization.
+Anyone can download and use this icon pack on their device. Please don't
+redistribute, repackage or sell the icon pack or its icons. App names and
+logos belong to their respective owners; icons here are redrawn in this
+pack's own style.
 
 ## 👤 Developer
 
-Made by **Salman Al Arafat** — [GitHub](https://github.com/Salman-Al-Arafat)
+Made by **`Salman Al Arafat`** — [GitHub](https://github.com/Salman-Al-Arafat)
 
 More apps: [Universal Send](https://github.com/Salman-Al-Arafat/Universal-Send) ·
 [AutoClicker PC](https://github.com/Salman-Al-Arafat/AutoClicker-PC)
