@@ -2,7 +2,13 @@
   <img alt="🇵🇸 Free Palestine — Stand for Humanity" src="assets/free-palestine.svg" width="760">
 </p>
 
-<h1 align="center">⬡ <code>Hexagon Glass Icon Pack</code></h1>
+<p align="center">
+  <img alt="Hexagon Glass Icon Pack app icon" src="assets/app-icon.svg" width="96">
+</p>
+
+<h1 align="center"><code>Hexagon Glass Icon Pack</code></h1>
+
+<p align="center"><sub>Simple white &amp; grey icons in a liquid-glass hexagon frame</sub></p>
 
 <p align="center">
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download APK" src="https://img.shields.io/badge/⬇_Download_v1.2_APK-2ea44f?style=for-the-badge"></a>
