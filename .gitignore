@@ -1,5 +1,0 @@
-*.keystore
-*.jks
-SIGNING.md
-build/
-*.apk
