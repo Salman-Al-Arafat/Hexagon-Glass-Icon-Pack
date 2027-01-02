@@ -1,7 +1,7 @@
 # Hexagon Glass Icon Pack
 
 <p align="center">
-  <img alt="Free Palestine" src="assets/free-palestine.svg" width="420">
+  <img alt="🇵🇸 Free Palestine — Stand for Humanity" src="assets/free-palestine.svg" width="760">
 </p>
 
 > **For personal use.** This icon pack is made for personal use — anyone can
