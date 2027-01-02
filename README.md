@@ -1,14 +1,9 @@
 <p align="center">
-  <img alt="Hexagon Glass Icon Pack" src="assets/title-banner.svg" width="760">
-</p>
-
-<p align="center">
   <img alt="🇵🇸 Free Palestine — Stand for Humanity" src="assets/free-palestine.svg" width="760">
 </p>
 
 <p align="center">
-  <b>Liquid-glass hexagon icons for Android</b><br>
-  10,372 icons · 10,736 mappings · 7,800+ supported apps · Material &amp; Transparency Liquid Glass
+  <img alt="Hexagon Glass Icon Pack" src="assets/title-banner.svg" width="760">
 </p>
 
 <p align="center">
@@ -23,7 +18,7 @@
 </p>
 
 **`Hexagon Glass Icon Pack`** gives your home screen a clean liquid-glass look:
-every icon sits in the same rounded hexagon glass frame, with white/grey
+every icon sits in the same rounded hexagon glass frame, with simple white and grey
 glyphs and transparent cutouts. It comes with a full companion app — browse
 the icons, apply the pack to your launcher, and request icons that are
 missing.
