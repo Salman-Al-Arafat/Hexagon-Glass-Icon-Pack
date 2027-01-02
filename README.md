@@ -76,8 +76,8 @@ Updates install directly over the previous version — your settings are kept.
 ### 📱 Companion app
 - **Home** — summary of your phone's apps and how many are supported,
   random icons over your own wallpaper, share and rate
-- **Icons** — browse popular icons with infinite scroll and fast inline
-  search across every icon in the pack
+- **Icons** — browse popular icons with fast inline search across
+  every icon in the pack
 - **Apply** — apply the pack to supported launchers (Nova, Niagara,
   Lawnchair, Pixel, Samsung, vivo, OPPO/realme, Infinix, OnePlus, Smart,
   Action, Microsoft and more); installed launchers are highlighted
