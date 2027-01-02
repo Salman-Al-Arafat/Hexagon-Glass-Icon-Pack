@@ -10,7 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download APK" src="https://img.shields.io/badge/⬇_Download_Download_v1.2_APK-2ea44f?style=for-the-badge"></a>
+  <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download APK" src="https://img.shields.io/badge/⬇_Download_v1.2_APK-2ea44f?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  <img alt="10,372 icons · 10,736 mappings · 7,800+ supported apps · ~95% popular coverage" src="assets/stats.svg" width="760">
 </p>
 
 <p align="center">
@@ -20,11 +24,11 @@
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/total?label=downloads"></a>
 </p>
 
-**`Hexagon Glass Icon Pack`** gives your home screen a clean liquid-glass look:
-every icon sits in the same rounded hexagon glass frame, with white/grey
-glyphs and transparent cutouts. It comes with a full companion app — browse
-the icons, apply the pack to your launcher, and request icons that are
-missing.
+**`Hexagon Glass Icon Pack`** gives your home screen a clean, consistent
+liquid-glass look. Every icon sits in the same rounded hexagon glass frame,
+with white/grey glyphs and transparent cutouts. The included companion app
+lets you browse the full icon library, apply the pack to your launcher, and
+request or generate icons that are missing.
 
 ## ⬇️ Download
 
@@ -32,12 +36,10 @@ missing.
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download Hexagon Glass Icon Pack v1.2 APK" src="https://img.shields.io/badge/Download-v1.2-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
 </p>
 
-**Download — version 1.2** (latest version: 1.2).
-
-Click the button above to download the APK directly, or browse all versions
-on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases)
-page. Then open the downloaded file on your Android phone to install.
-Updates install directly over the previous version — your settings are kept.
+Tap the button above to download the **v1.2 APK** directly, or browse all
+versions on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases)
+page. Open the downloaded file on your Android phone to install. Updates
+install directly over the previous version, so your settings are preserved.
 
 
 ## 📊 Coverage
@@ -74,8 +76,8 @@ Updates install directly over the previous version — your settings are kept.
 
 ### 🎨 Icons
 - **10,372 hexagon glass icons** with **10,736 app mappings** covering
-  **7,800+ supported apps** (package + activity variants, so icons
-  actually replace on your phone)
+  **7,800+ supported apps** (package + activity variants for reliable
+  matching across devices and launchers)
 - Around **95% of the most popular apps** covered out of the box
 - One consistent frame, size, shadow and 3D glass effect on every icon
 - Single-colour logos in white, two-colour logos in white + grey, cutouts
@@ -102,9 +104,9 @@ Updates install directly over the previous version — your settings are kept.
 - Multiple languages (System, English, বাংলা, हिन्दी, Español, العربية,
   Français) and smooth animations throughout
 
-## 🧪 Experiment — support any app yourself
+## 🧪 Experiment — generate any missing icon
 
-Missing an icon? You don't have to wait anymore. In **Request**, select
+Missing an icon? You don't have to wait for an update. In **Request**, select
 any unsupported apps and tap **Experiment**:
 
 1. The on-device engine extracts each app's logo, removes its background
@@ -126,7 +128,7 @@ needed for generation.
 > icon helps the developer add it properly for **other users** in future
 > updates. It's really helpful for the developer and other users.
 
-## 🔄 How to use
+## 🚀 Getting started
 
 1. **Install** the APK from Releases.
 2. On first open, allow the image permission when asked — Transparency
@@ -143,7 +145,7 @@ needed for generation.
 
 | Requirement | Details |
 | --- | --- |
-| Platform | Android |
+| Platform | Android 5.0+ |
 | Launcher | Any launcher with third-party icon-pack support (Nova, Niagara, Lawnchair, vivo, Samsung, etc.) |
 | Package | `com.salmanalarafat.hexagonglassiconpack` |
 | Version | 1.2 |
@@ -151,7 +153,7 @@ needed for generation.
 
 ## ❤️ Donate
 
-If you like this icon pack, you can support development:
+If you enjoy this icon pack, you can support its continued development:
 
 <p align="center">
   <a href="https://salman-al-arafat.github.io/Hexagon-Glass-Icon-Pack/"><img alt="Donate" src="https://img.shields.io/badge/❤️_Donate-Binance_Pay_·_Crypto-2ea44f?style=for-the-badge"></a>
