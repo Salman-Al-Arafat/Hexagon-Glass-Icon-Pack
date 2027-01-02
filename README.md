@@ -29,8 +29,6 @@ missing.
   <a href="https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases/download/v1.2/Hexagon-Glass-Icon-Pack-v1.2.apk"><img alt="Download Hexagon Glass Icon Pack v1.2 APK" src="https://img.shields.io/badge/Download-v1.2-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
 </p>
 
-**Download — version 1.2** (latest version: 1.2).
-
 Click the button above to download the APK directly, or browse all versions
 on the [**Releases**](https://github.com/Salman-Al-Arafat/Hexagon-Glass-Icon-Pack/releases)
 page. Then open the downloaded file on your Android phone to install.
